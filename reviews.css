@@ -1,0 +1,214 @@
+/* Reviews Page Styles */
+
+/* Reviews Hero Section */
+.reviews-hero {
+    padding-top: 120px;
+    padding-bottom: 60px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0f172a 100%);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    text-align: center;
+    color: white;
+    min-height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reviews-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    text-shadow: 0 0 40px rgba(96, 165, 250, 0.5);
+}
+
+.reviews-hero p {
+    font-size: 1.3rem;
+    opacity: 0.9;
+}
+
+/* Reviews Carousel */
+#reviews {
+    background: #f8f9fa;
+    padding: 80px 10%;
+    overflow: hidden;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#reviews h2 {
+    color: #1e3a8a;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.reviews-carousel {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.review-card {
+    flex: 0 0 100%;
+    max-width: 100%;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    margin: 0 10px;
+}
+
+.review-stars {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    letter-spacing: 5px;
+}
+
+.review-card p {
+    color: #555;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    font-style: italic;
+    margin-bottom: 25px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.review-card h4 {
+    color: #1e3a8a;
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+}
+
+.review-card span {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #1e3a8a;
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.carousel-btn:hover {
+    background: #3b82f6;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.prev-btn {
+    left: 10px;
+}
+
+.next-btn {
+    right: 10px;
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.carousel-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ccc;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.carousel-dot.active {
+    background: #1e3a8a;
+    transform: scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .reviews-hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .reviews-hero p {
+        font-size: 1.1rem;
+    }
+    
+    #reviews {
+        padding: 60px 5%;
+    }
+    
+    .review-card {
+        padding: 25px 15px;
+        margin: 0 5px;
+    }
+    
+    .review-card p {
+        font-size: 1rem;
+    }
+    
+    .review-stars {
+        font-size: 1.2rem;
+    }
+    
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1.2rem;
+    }
+    
+    .prev-btn {
+        left: 5px;
+    }
+    
+    .next-btn {
+        right: 5px;
+    }
+}
+
+/* Dark Mode */
+.dark #reviews {
+    background: #1a1a1a;
+}
+
+.dark #reviews h2 {
+    color: #60a5fa;
+}
+
+.dark .review-card {
+    background: #2d2d2d;
+}
+
+.dark .review-card p {
+    color: #ccc;
+}
+
+.dark .review-card h4 {
+    color: #60a5fa;
+}
+
+.dark .review-card span {
+    color: #aaa;
+}
+

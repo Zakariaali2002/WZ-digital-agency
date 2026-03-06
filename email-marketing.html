@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Marketing | Zakaria Ali</title>
+    <link rel="stylesheet" href="int.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .service-detail { padding: 120px 10% 60px; min-height: 100vh; background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0f172a 100%); }
+        .service-detail-content { max-width: 900px; margin: 0 auto; background: white; border-radius: 20px; padding: 50px; box-shadow: 0 10px 40px rgba(0,0,0,0.3); }
+        .back-btn { display: inline-block; padding: 12px 25px; background: #3b82f6; color: white; text-decoration: none; border-radius: 25px; margin-bottom: 30px; transition: all 0.3s; }
+        .back-btn:hover { background: #2563eb; transform: translateY(-2px); }
+        .service-icon { font-size: 4rem; margin-bottom: 20px; }
+        h1 { color: #1e3a8a; font-size: 2.5rem; margin-bottom: 20px; }
+        .description { color: #555; font-size: 1.1rem; line-height: 1.8; margin-bottom: 30px; }
+        .section { margin-bottom: 40px; }
+        .section h2 { color: #1e3a8a; font-size: 1.5rem; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 3px solid #3b82f6; }
+        .section ul { list-style: none; padding: 0; }
+        .section ul li { padding: 15px 20px; margin-bottom: 15px; background: #f8f9fa; border-radius: 10px; border-left: 4px solid #3b82f6; color: #555; line-height: 1.6; }
+        .section ul li strong { color: #1e3a8a; }
+        .cta-section { background: linear-gradient(45deg, #3b82f6, #60a5fa); padding: 40px; border-radius: 15px; text-align: center; margin-top: 40px; }
+        .cta-section h3 { color: white; font-size: 1.5rem; margin-bottom: 15px; }
+        .cta-section p { color: rgba(255,255,255,0.9); margin-bottom: 20px; }
+        .cta-btn { display: inline-block; padding: 15px 40px; background: white; color: #3b82f6; text-decoration: none; border-radius: 30px; font-weight: 600; transition: all 0.3s; }
+        .cta-btn:hover { transform: scale(1.05); box-shadow: 0 5px 20px rgba(0,0,0,0.2); }
+        @media (max-width: 768px) { .service-detail { padding: 100px 5% 40px; } .service-detail-content { padding: 30px 20px; } h1 { font-size: 1.8rem; } }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="logo">Zakaria.</div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="index_new.html">Home</a></li>
+                <li><a href="index_new.html#about">About</a></li>
+                <li><a href="index_new.html#services">Services</a></li>
+                <li><a href="index_new.html#projects">Projects</a></li>
+                <li><a href="index_new.html#contact">Contact</a></li>
+            </ul>
+            <button class="signin-btn" onclick="openSignInModal()">Sign In</button>
+            <button id="theme-toggle">🌙</button>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <section class="service-detail">
+        <div class="service-detail-content">
+            <a href="index_new.html#services" class="back-btn">← Back to Services</a>
+            <div class="service-icon">📧</div>
+            <h1>Email Marketing</h1>
+            <p class="description">Nurture leads and drive conversions with effective email marketing campaigns. We create personalized email strategies that engage your audience and boost sales.</p>
+            
+            <div class="section">
+                <h2>What's Included:</h2>
+                <ul>
+                    <li><strong>Email Strategy:</strong> Planning campaigns aligned with your goals</li>
+                    <li><strong>Template Design:</strong> Beautiful, responsive email templates</li>
+                    <li><strong>Copywriting:</strong> Compelling email content</li>
+                    <li><strong>Automation:</strong> Welcome sequences, follow-ups, and drip campaigns</li>
+                    <li><strong>List Segmentation:</strong> Targeting specific audience groups</li>
+                    <li><strong>A/B Testing:</strong> Testing subject lines and content</li>
+                    <li><strong>Analytics:</strong> Tracking open rates, clicks, and conversions</li>
+                    <li><strong>Lead Magnets:</strong> Creating opt-in offers</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Benefits:</h2>
+                <ul>
+                    <li>High ROI ($42 for every $1 spent)</li>
+                    <li>Nurture leads through the sales funnel</li>
+                    <li>Increase customer retention</li>
+                    <li>Drive repeat purchases</li>
+                    <li>Personalized communication with customers</li>
+                    <li>Build long-term relationships with audience</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Pricing:</h2>
+                <ul>
+                    <li><strong>Basic Package:</strong> $149/month - Setup, 2 campaigns/month</li>
+                    <li><strong>Professional Package:</strong> $299/month - Full automation, unlimited campaigns</li>
+                    <li><strong>Enterprise Package:</strong> $499/month - Dedicated strategy, advanced automation</li>
+                </ul>
+            </div>
+            
+            <div class="cta-section">
+                <h3>Ready to Boost Your Email Results?</h3>
+                <p>Let's create powerful email campaigns that convert</p>
+                <a href="index_new.html#contact" class="cta-btn">Get Started Today</a>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
+

@@ -1,0 +1,214 @@
+/* About Page Styles */
+
+/* About Hero Section */
+.about-hero {
+    padding-top: 120px;
+    padding-bottom: 60px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0f172a 100%);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    text-align: center;
+    color: white;
+    min-height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    text-shadow: 0 0 40px rgba(96, 165, 250, 0.5);
+}
+
+.about-hero p {
+    font-size: 1.3rem;
+    opacity: 0.9;
+}
+
+/* About Section */
+#about {
+    padding: 80px 10%;
+    background: #f8f9fa;
+}
+
+.about-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+    max-width: 700px;
+}
+
+.about-text h2 {
+    color: #1e3a8a;
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: #555;
+    line-height: 1.9;
+    font-size: 1.05rem;
+}
+
+.about-text strong {
+    color: #3b82f6;
+}
+
+.about-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 250px;
+}
+
+.stat-item {
+    background: white;
+    padding: 25px 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #3b82f6;
+}
+
+.stat-label {
+    font-size: 1rem;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Skills Section */
+#skills {
+    padding: 80px 10%;
+    background: white;
+}
+
+#skills h2 {
+    color: #1e3a8a;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.skills-grid {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.skill-item {
+    background: #f8f9fa;
+    padding: 20px 25px;
+    border-radius: 12px;
+}
+
+.skill-item h3 {
+    color: #1e3a8a;
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+}
+
+.skill-bar {
+    background: #e2e8f0;
+    height: 12px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.skill-progress {
+    height: 100%;
+    background: linear-gradient(45deg, #3b82f6, #60a5fa);
+    border-radius: 6px;
+    transition: width 1s ease;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .about-hero p {
+        font-size: 1.1rem;
+    }
+    
+    #about, #skills {
+        padding: 60px 5%;
+    }
+    
+    .about-content {
+        flex-direction: column;
+    }
+    
+    .about-text h2 {
+        font-size: 1.8rem;
+    }
+    
+    .about-stats {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .stat-item {
+        flex: 1;
+        min-width: 150px;
+    }
+}
+
+/* Dark Mode */
+.dark #about,
+.dark #skills {
+    background: #1a1a1a;
+}
+
+.dark .about-text p {
+    color: #ccc;
+}
+
+.dark .about-text h2 {
+    color: #60a5fa;
+}
+
+.dark .stat-item {
+    background: #2d2d2d;
+}
+
+.dark .stat-label {
+    color: #aaa;
+}
+
+.dark .skill-item {
+    background: #2d2d2d;
+}
+
+.dark .skill-item h3 {
+    color: #60a5fa;
+}
+
+.dark .skill-bar {
+    background: #404040;
+}
+

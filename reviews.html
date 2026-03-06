@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews | Zakaria Ali</title>
+    <link rel="stylesheet" href="int.css">
+    <link rel="stylesheet" href="reviews.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">Zakaria.</div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="signin-btn" onclick="openSignInModal()">Sign In</button>
+            <button id="theme-toggle">🌙</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- REVIEWS HERO -->
+    <section class="reviews-hero">
+        <div class="reviews-hero-content">
+            <h1>Client Reviews</h1>
+            <p>What my clients say about my services</p>
+        </div>
+    </section>
+
+    <!-- REVIEWS CAROUSEL -->
+    <section id="reviews">
+        <div class="reviews-carousel">
+            <div class="carousel-track">
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Amazing work! Our sales increased by 3X within 2 months. Highly recommended!"</p>
+                    <h4>- Ahmed Khan</h4>
+                    <span>CEO, Tech Solutions</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Professional and dedicated. Our SEO rankings improved drastically within weeks."</p>
+                    <h4>- Sara Malik</h4>
+                    <span>Fashion Brand Owner</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Excellent social media strategy! Our follower count grew from 1K to 50K in just 6 months."</p>
+                    <h4>- Muhammad Ali</h4>
+                    <span>Restaurant Chain</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"The Google Ads campaign generated 500+ qualified leads. Outstanding ROI!"</p>
+                    <h4>- Fatima Zahid</h4>
+                    <span>Real Estate Developer</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Transformed our online presence completely. Our website traffic doubled in 3 months!"</p>
+                    <h4>- Hassan Raza</h4>
+                    <span>E-commerce Store</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Very knowledgeable and professional. Delivered results beyond expectations."</p>
+                    <h4>- Ayesha Khan</h4>
+                    <span>Healthcare Clinic</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Our email campaigns now have a 40% conversion rate. Game changer for our business!"</p>
+                    <h4>- Imran Sheikh</h4>
+                    <span>Marketing Director</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Great communication and reporting. Always kept us informed about progress."</p>
+                    <h4>- Nadia Iqbal</h4>
+                    <span>Startup Founder</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Our brand awareness increased by 200%. Incredible results!"</p>
+                    <h4>- Bilal Ahmed</h4>
+                    <span>Retail Business</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Professional team with excellent results. Our business has grown 3x since hiring them."</p>
+                    <h4>- Rabia Sultana</h4>
+                    <span>Beauty Salon</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"The best digital marketing investment we made. Leads increased by 300%!"</p>
+                    <h4>- Omar Farooq</h4>
+                    <span>Software Company</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Exceptional work on our PPC campaigns. Cost per acquisition dropped significantly."</p>
+                    <h4>- Saima Bano</h4>
+                    <span>Online Education</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Our local SEO is now #1 on Google. Highly skilled team!"</p>
+                    <h4>- Tariq Mahmood</h4>
+                    <span>Local Services</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Content marketing strategy was spot on. Engagement is through the roof!"</p>
+                    <h4>- Zainab Malik</h4>
+                    <span>Lifestyle Blog</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Fantastic results on Instagram. Our reach expanded internationally!"</p>
+                    <h4>- Danish Ali</h4>
+                    <span>Food & Beverage</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Comprehensive analytics helped us understand our customers better. Valuable insights!"</p>
+                    <h4>- Hira Khan</h4>
+                    <span>Retail Chain</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Our Facebook ads ROI increased by 250%. Excellent campaign management!"</p>
+                    <h4>- Asad Ullah</h4>
+                    <span>Online Store</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Professional, timely, and results-driven. Couldn't ask for better service!"</p>
+                    <h4>- Mehwish Hayat</h4>
+                    <span>Fitness Center</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Increased our conversion rate by 150%. Our sales have never been better!"</p>
+                    <h4>- Shahid Afridi</h4>
+                    <span>Automotive Sales</span>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Outstanding digital marketing expertise. Our business is thriving now!"</p>
+                    <h4>- Uzma Khan</h4>
+                    <span>Event Planning</span>
+                </div>
+            </div>
+            <button class="carousel-btn prev-btn">❮</button>
+            <button class="carousel-btn next-btn">❯</button>
+            <div class="carousel-dots"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Zakaria.</h3>
+                <p>Digital Marketing Expert helping businesses thrive in the digital landscape.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li>📧 zakriaali452@gmail.com</li>
+                    <li>📱 03182705359</li>
+                    <li>📍 Marina garden malir 15</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Zakaria Ali | Digital Marketing Portfolio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Sign In Modal -->
+    <div id="signInModal" class="signin-modal">
+        <div class="signin-modal-content">
+            <span class="signin-modal-close" onclick="closeSignInModal()">&times;</span>
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Sign in to access your account</p>
+            
+            <div id="signinStatus" class="signin-status"></div>
+            
+            <form id="signinForm" onsubmit="handleSignIn(event)">
+                <div class="signin-form-group">
+                    <label for="signinEmail">Email Address</label>
+                    <input type="email" id="signinEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="signin-form-group">
+                    <label for="signinPassword">Password</label>
+                    <input type="password" id="signinPassword" placeholder="Enter your password" required>
+                </div>
+                <div class="signin-remember">
+                    <label>
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <button type="submit" class="signin-submit-btn">Sign In</button>
+            </form>
+            
+            <div class="signin-divider">
+                <span>or continue with</span>
+            </div>
+            
+            <div class="signin-social">
+                <button class="signin-social-btn">
+                    <span>🔵</span> Google
+                </button>
+                <button class="signin-social-btn">
+                    <span>💙</span> Facebook
+                </button>
+            </div>
+            
+            <p class="signin-footer">
+                Don't have an account? <a href="#">Sign Up</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+

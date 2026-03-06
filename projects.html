@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Zakaria Ali</title>
+    <link rel="stylesheet" href="int.css">
+    <link rel="stylesheet" href="projects.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">Zakaria.</div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="reviews.html"> Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="signin-btn" onclick="openSignInModal()">Sign In</button>
+            <button id="theme-toggle">🌙</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PROJECTS HERO -->
+    <section class="projects-hero">
+        <div class="projects-hero-content">
+            <h1>My Projects</h1>
+            <p>Showcasing successful digital marketing campaigns</p>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+        <div class="project-grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d" alt="Lahore Fashion Brand">
+                <h3>Lahore Fashion House</h3>
+                <p>SEO & Social Media Marketing - Increased sales by 150% in 3 months</p>
+                <span class="client-badge">📍 Lahore, Pakistan</span>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3" alt="Karachi Tech Startup">
+                <h3>Karachi Tech Solutions</h3>
+                <p>Google Ads Campaign - Generated 500+ leads with 200% ROAS</p>
+                <span class="client-badge">📍 Karachi, Pakistan</span>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4" alt="Islamabad Restaurant">
+                <h3>Islamabad Food Chain</h3>
+                <p>Social Media Growth - Grew from 5K to 75K followers in 6 months</p>
+                <span class="client-badge">📍 Islamabad, Pakistan</span>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f" alt="Peshawar E-commerce">
+                <h3>Peshawar E-Store</h3>
+                <p>Complete Digital Marketing - 300% increase in online orders</p>
+                <span class="client-badge">📍 Peshawar, Pakistan</span>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655" alt="Multan Real Estate">
+                <h3>Multan Real Estate Co.</h3>
+                <p>Lead Generation - 200+ qualified property buyers in 4 months</p>
+                <span class="client-badge">📍 Multan, Pakistan</span>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d" alt="Healthcare Clinic">
+                <h3>Rawalpindi Healthcare</h3>
+                <p>Local SEO & Google Ads - First page ranking, 100+ appointments monthly</p>
+                <span class="client-badge">📍 Rawalpindi, Pakistan</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Zakaria.</h3>
+                <p>Digital Marketing Expert helping businesses thrive in the digital landscape.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li>📧 zakriaali452@gmail.com</li>
+                    <li>📱 03182705359</li>
+                    <li>📍 Marina garden malir 15</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Zakaria Ali | Digital Marketing Portfolio. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Sign In Modal -->
+    <div id="signInModal" class="signin-modal">
+        <div class="signin-modal-content">
+            <span class="signin-modal-close" onclick="closeSignInModal()">&times;</span>
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Sign in to access your account</p>
+            
+            <div id="signinStatus" class="signin-status"></div>
+            
+            <form id="signinForm" onsubmit="handleSignIn(event)">
+                <div class="signin-form-group">
+                    <label for="signinEmail">Email Address</label>
+                    <input type="email" id="signinEmail" placeholder="Enter your email" required>
+                </div>
+                <div class="signin-form-group">
+                    <label for="signinPassword">Password</label>
+                    <input type="password" id="signinPassword" placeholder="Enter your password" required>
+                </div>
+                <div class="signin-remember">
+                    <label>
+                        <input type="checkbox"> Remember me
+                    </label>
+                    <a href="#">Forgot Password?</a>
+                </div>
+                <button type="submit" class="signin-submit-btn">Sign In</button>
+            </form>
+            
+            <div class="signin-divider">
+                <span>or continue with</span>
+            </div>
+            
+            <div class="signin-social">
+                <button class="signin-social-btn">
+                    <span>🔵</span> Google
+                </button>
+                <button class="signin-social-btn">
+                    <span>💙</span> Facebook
+                </button>
+            </div>
+            
+            <p class="signin-footer">
+                Don't have an account? <a href="#">Sign Up</a>
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Marketing | Zakaria Ali</title>
+    <link rel="stylesheet" href="int.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .service-detail {
+            padding: 120px 10% 60px;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0f172a 100%);
+        }
+        .service-detail-content {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        .back-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: #3b82f6;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            margin-bottom: 30px;
+            transition: all 0.3s;
+        }
+        .back-btn:hover {
+            background: #2563eb;
+            transform: translateY(-2px);
+        }
+        .service-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #1e3a8a;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        .description {
+            color: #555;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section h2 {
+            color: #1e3a8a;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #3b82f6;
+        }
+        .section ul {
+            list-style: none;
+            padding: 0;
+        }
+        .section ul li {
+            padding: 15px 20px;
+            margin-bottom: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #3b82f6;
+            color: #555;
+            line-height: 1.6;
+        }
+        .section ul li strong {
+            color: #1e3a8a;
+        }
+        .cta-section {
+            background: linear-gradient(45deg, #3b82f6, #60a5fa);
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        .cta-section h3 {
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        .cta-section p {
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 20px;
+        }
+        .cta-btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: white;
+            color: #3b82f6;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .cta-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+        @media (max-width: 768px) {
+            .service-detail {
+                padding: 100px 5% 40px;
+            }
+            .service-detail-content {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">Zakaria.</div>
+        <div class="nav-right">
+            <ul class="nav-links">
+                <li><a href="index_new.html">Home</a></li>
+                <li><a href="index_new.html#about">About</a></li>
+                <li><a href="index_new.html#services">Services</a></li>
+                <li><a href="index_new.html#projects">Projects</a></li>
+                <li><a href="index_new.html#contact">Contact</a></li>
+            </ul>
+            <button class="signin-btn" onclick="openSignInModal()">Sign In</button>
+            <button id="theme-toggle">🌙</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="service-detail">
+        <div class="service-detail-content">
+            <a href="index_new.html#services" class="back-btn">← Back to Services</a>
+            
+            <div class="service-icon">📱</div>
+            <h1>Social Media Marketing</h1>
+            
+            <p class="description">
+                Build a strong social presence and engage with your audience on platforms where they spend their time. Our social media marketing services help grow your brand and drive conversions. We create compelling content that resonates with your target market and builds lasting relationships with your customers.
+            </p>
+            
+            <div class="section">
+                <h2>What's Included:</h2>
+                <ul>
+                    <li><strong>Strategy Development:</strong> Custom social media strategy aligned with business goals</li>
+                    <li><strong>Content Creation:</strong> Engaging posts, stories, videos, and infographics</li>
+                    <li><strong>Community Management:</strong> Responding to comments and messages</li>
+                    <li><strong>Account Management:</strong> Full account handling and daily posting</li>
+                    <li><strong>Analytics:</strong> Tracking engagement, reach, and ROI</li>
+                    <li><strong>Influencer Marketing:</strong> Partnering with relevant influencers</li>
+                    <li><strong>Paid Social Ads:</strong> Targeted advertising campaigns</li>
+                    <li><strong>Hashtag Strategy:</strong> Research and optimization of hashtags</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Benefits:</h2>
+                <ul>
+                    <li>Increase brand awareness and reach</li>
+                    <li>Build engaged community of followers</li>
+                    <li>Drive traffic to your website</li>
+                    <li>Generate leads and conversions</li>
+                    <li>Improve customer loyalty and retention</li>
+                    <li>Cost-effective marketing with high ROI</li>
+                </ul>
+            </div>
+            
+            <div class="section">
+                <h2>Pricing:</h2>
+                <ul>
+                    <li><strong>Starter Package:</strong> $199/month - 2 platforms, 12 posts/month</li>
+                    <li><strong>Professional Package:</strong> $399/month - 4 platforms, 30 posts/month, ads management</li>
+                    <li><strong>Premium Package:</strong> $699/month - All platforms, daily posting, full management</li>
+                </ul>
+            </div>
+            
+            <div class="cta-section">
+                <h3>Ready to Grow Your Social Presence?</h3>
+                <p>Let's build your brand together with powerful social media marketing</p>
+                <a href="index_new.html#contact" class="cta-btn">Get Started Today</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+

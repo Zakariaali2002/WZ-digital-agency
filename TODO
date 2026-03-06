@@ -1,0 +1,36 @@
+# Zakaria Portfolio Website - Complete
+
+## Admin Login Credentials:
+- **Email:** zakriaali452@gmail.com
+- **Password:** admin123
+
+## Features:
+
+### 1. User Registration & Login
+- Users can sign up with name, email, and password
+- Users can sign in with their credentials
+- All user data is saved to localStorage database
+
+### 2. Contact Form
+- Visitors can send messages
+- All messages are saved to database
+
+### 3. Admin Panel
+- Access by clicking "🔧 Admin" in the navigation
+- Login with admin credentials:
+  - Email: zakriaali452@gmail.com
+  - Password: admin123
+- View all registered users
+- View all contact messages
+- View login history
+- Export data as JSON
+- Clear database
+
+### 4. User Dashboard
+- Shows after login
+- Displays user account info
+- Shows database statistics
+
+## How to Use:
+1. **For Users:** Click "Sign In" → Sign Up or Sign In
+2. **For Admin:** Click "🔧 Admin" → Enter credentials above → View database
