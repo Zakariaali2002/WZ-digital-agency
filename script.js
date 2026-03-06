@@ -323,9 +323,9 @@ function showAdminLogin() {
     adminPanel.className = 'signin-modal';
     
     adminPanel.innerHTML = `
-        <div class="signin-modal-content" style="max-width: 400px;">
+        <div class="signin-modal-content" style="max-width: 600px;">
             <span class="signin-modal-close" onclick="closeAdminLogin()">&times;</span>
-            <h2>🔧 Admin Login</h2>
+            <h2>Admin Login</h2>
             <p class="subtitle">Enter admin credentials to access database</p>
             
             <div id="adminLoginStatus" class="signin-status"></div>
